@@ -19,4 +19,4 @@ Luo rivit tauluun joko klikkaamalla oikean laidan valikosta `Add Column`-kuvaket
 ![image](https://github.com/user-attachments/assets/e2add811-97d2-4a23-9697-799e1411bcaa)
 
 Nimeä ja valitse tietotyyppi. Muista varcharissa laittaa ruksi kohtaan *Precision* ja kirjoittaa tarkoituksen mukainen merkkimäärä nollan tilalle.
-Tarvittaessa ruksita kohta *In Primary Key*.
+Tarvittaessa ruksita kohta *In Primary Key*. *Allow Nulls*-kohdassa oletuksen on No, mutta jos haluat että tiedon voi jättää kirjaamatta, klikkaa ruksi ruutuun ja valitse alasvetovalikosta *Yes*.
