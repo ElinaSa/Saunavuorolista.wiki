@@ -4,7 +4,7 @@
 
 SQL Power Architectilla saa helposti luotua tietokantaan vietävät taulut tietoineen ja tehtyä taulujen yhdistelyt.
 
-## Palikkaohjeet :
+## Palikkaohjeet 
 
 Kun avaat Power Architecin, näkyvissä on vain PlayPen Database vasemman laidan valikkopuussa. Älä hämäänny! 
 
