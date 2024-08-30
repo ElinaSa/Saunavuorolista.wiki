@@ -7,4 +7,6 @@ Tässä kohtaa ohjelma kertoo mahdollisista virheistä. (Itselläni oli livahtan
 
 ![6xmLF0Fp1J](https://github.com/user-attachments/assets/56a0d898-8056-4017-946b-8bef42321559)
 
+Tämän jälkeen näkyviin tulee luotujen taulujen skripti, jonka tallensin nimellä LuoSaunavuorotTietokanta. Lisäksi kopioin skriptin, jotta se on helposti käytettävissä SQL Serverin puolella.
+
 ![javaw_35TeXMYPZB](https://github.com/user-attachments/assets/5cf8c93c-382c-4b2b-817e-49e85f4e3fff)
