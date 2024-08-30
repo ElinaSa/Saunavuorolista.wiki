@@ -22,9 +22,10 @@ Microsoft SQL Server Management Studiossa mennään vasemman laidan Object Explo
 
 Tämän jälkeen luotava tietokanta nimetään General-välilehdellä, jolla myös määritellään owner ja initial sizes. Options-välilehdellä määritellään kieliasetukset (Finnish_Swedish CI_AS) kohdassa Collation.
 
-:warning: Älä paina `Add`-nappia!
+:warning: Älä paina `Add`-nappia! OK:lla eteenpäin!
 
 ![image](https://github.com/user-attachments/assets/8ed1139e-07f3-4af3-902e-d0749fafa571)
+
 
 ![image](https://github.com/user-attachments/assets/8139ba45-2ca6-4e16-b62e-f5ca3dd0c676)
 
