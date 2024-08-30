@@ -1,6 +1,6 @@
 # Toimenpiteet SQL Power Architectissa
 
-Suunnitellun rakenteen hyödyntämiseksi SQL Server Management Studiossa valitaan SQL Power Architectin toimintorivillä Forward Engineering SQL Scriptiä: 
+Suunnitellun rakenteen hyödyntämiseksi SQL Server Management Studiossa valitaan SQL Power Architectin toimintorivillä Forward Engineering SQL Scriptiä:   
 ![image](https://github.com/user-attachments/assets/042041f0-ea4c-48db-a662-d03f5f977efa)
 
 Tässä kohtaa ohjelma kertoo mahdollisista virheistä. (Itselläni oli livahtanut ääkkösiä taulujen ja sarakkeiden fyysisiin nimiin (physical name), joten palasin korjaamaan nimet.) Uudella yrityksellä herjasi edelleen joistain jo korjatuista nimistä, joten valitsin Quick Fix All -toiminnon.
