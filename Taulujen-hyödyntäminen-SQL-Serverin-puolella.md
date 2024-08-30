@@ -14,6 +14,7 @@ Tämän jälkeen näkyviin tulee luotujen taulujen skripti, jonka tallensin nime
 # Toimenpiteet SQL Serverissä
 
 Microsoft SQL Server Management Studiossa mennään vasemman laidan Object Explorer valikossa kansion Databases päälle ja siin klikataan hiiren kakkosnapilla, tämän jälkeen valitaan New Database.
+
 ![image](https://github.com/user-attachments/assets/219f51b3-09ed-46ff-b33f-3cfdb2e52a91)
 
 
