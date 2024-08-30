@@ -10,3 +10,10 @@ Tässä kohtaa ohjelma kertoo mahdollisista virheistä. (Itselläni oli livahtan
 Tämän jälkeen näkyviin tulee luotujen taulujen skripti, jonka tallensin nimellä LuoSaunavuorotTietokanta. Lisäksi kopioin skriptin, jotta se on helposti käytettävissä SQL Serverin puolella.
 
 ![javaw_35TeXMYPZB](https://github.com/user-attachments/assets/5cf8c93c-382c-4b2b-817e-49e85f4e3fff)
+
+# Toimenpiteet SQL Serverissä
+
+Microsoft SQL Server Management Studiossa mennään vasemman laidan Object Explorer valikossa kansion Databases päälle ja siin klikataan hiiren kakkosnapilla, tämän jälkeen valitaan New Database.
+![image](https://github.com/user-attachments/assets/219f51b3-09ed-46ff-b33f-3cfdb2e52a91)
+
+
