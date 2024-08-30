@@ -24,5 +24,7 @@ T채m채n j채lkeen luotava tietokanta nimet채채n General-v채lilehdell채, jolla my�
 
 ![image](https://github.com/user-attachments/assets/8ed1139e-07f3-4af3-902e-d0749fafa571)
 
+![image](https://github.com/user-attachments/assets/8139ba45-2ca6-4e16-b62e-f5ca3dd0c676)
+
 
 
