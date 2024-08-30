@@ -26,6 +26,7 @@ Tämän jälkeen luotava tietokanta nimetään General-välilehdellä, jolla my�
 
 ![image](https://github.com/user-attachments/assets/8ed1139e-07f3-4af3-902e-d0749fafa571)
 
+Mene tietokantalieriön Saunavuorot päälle ja ota hiiren kakkospainikkeella New Query. Tyhjään kyselyyn liitä Architechista kopioitu skripti. Aja se toiminnolla Execute. (Järkevää olisi kokeilla ensin Parse-toiminnolla.)
 
 ![image](https://github.com/user-attachments/assets/8139ba45-2ca6-4e16-b62e-f5ca3dd0c676)
 
