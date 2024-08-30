@@ -13,8 +13,13 @@ Tämän jälkeen näkyviin tulee luotujen taulujen skripti, jonka tallensin nime
 
 # Toimenpiteet SQL Serverissä
 
-Microsoft SQL Server Management Studiossa mennään vasemman laidan Object Explorer valikossa kansion Databases päälle ja siin klikataan hiiren kakkosnapilla, tämän jälkeen valitaan New Database.
+Microsoft SQL Server Management Studiossa mennään vasemman laidan Object Explorer valikossa kansion Databases päälle ja klikataan hiiren kakkosnapilla, tämän jälkeen valitaan New Database.
 
 ![image](https://github.com/user-attachments/assets/219f51b3-09ed-46ff-b33f-3cfdb2e52a91)
+
+Tämän jälkeen luotava tietokanta nimetään General-välilehdellä, jolla myös määritellään owner ja initial sizes. Options-välilehdellä määritellään kieliasetukset (Finnish_Swedish CI_AS) kohdassa Collation.
+
+![image](https://github.com/user-attachments/assets/8ed1139e-07f3-4af3-902e-d0749fafa571)
+
 
 
