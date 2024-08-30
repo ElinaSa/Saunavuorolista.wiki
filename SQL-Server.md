@@ -1,10 +1,12 @@
 # Aloitus
 
-Kun tietokanta on luotu, se tarvitsee vielä virittelyä. Klikkaa Database Diagrams ja vastaa Yes.
+Kun tietokanta on luotu, se tarvitsee vielä pienen loppusilauksen. Klikkaa Database Diagrams ja vastaa Yes.
 
 ![image](https://github.com/user-attachments/assets/c39514f7-0e3d-4f62-a2c2-67e982910401)
 
-Architectissa luodut taulut näkyvät tietokannassa
+# 
+
+Architectissa luodut taulut näkyvät tietokannassa, mutta niihin ei ole vielä syötetty mitään tietoja.
 
 ![image](https://github.com/user-attachments/assets/94a6096d-234a-4784-b2ed-bfd02af4554d)
 
