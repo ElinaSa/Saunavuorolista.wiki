@@ -1,0 +1,12 @@
+# Toimenpiteet SQL Power Architectissa
+
+Suunnitellun rakenteen hyödyntämiseksi SQL Server Management Studiossa valitaan SQL Power Architectin toimintorivillä Forward Engineering SQL Scriptiä: 
+![image](https://github.com/user-attachments/assets/042041f0-ea4c-48db-a662-d03f5f977efa)
+
+Tässä kohtaa ohjelma kertoo mahdollisista virheistä. (Itselläni oli livahtanut ääkkösiä taulujen ja sarakkeiden fyysisiin nimiin (physical name), joten palasin korjaamaan nimet.) Uudella yrityksellä herjasi edelleen joistain jo korjatuista nimistä, joten valitsin Quick Fix All -toiminnon.
+
+![6xmLF0Fp1J](https://github.com/user-attachments/assets/56a0d898-8056-4017-946b-8bef42321559)
+
+Tämän jälkeen näkyviin tulee luotujen taulujen skripti, jonka tallensin nimellä LuoSaunavuorotTietokanta. Lisäksi kopioin skriptin, jotta se on helposti käytettävissä SQL Serverin puolella.
+
+![javaw_35TeXMYPZB](https://github.com/user-attachments/assets/5cf8c93c-382c-4b2b-817e-49e85f4e3fff)
